@@ -5,7 +5,7 @@
 |marcin2x|Marcin Jezierski|Tech Lead|
 |wojgrochola|Wojtek Grochola|---|
 |---|Damian Janas|---|
-|---|Piotr Leńczyk|---|
+|totodot|Piotr Leńczyk|---|
 |---|Bartek Kahl|---|
 |---|Justyna Michalik|---|
 |---|Kamil Paradowski|---|
