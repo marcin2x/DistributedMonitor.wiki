@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 |---|Katarzyna Baran|Team Lead|
 |marcin2x|Marcin Jezierski|Tech Lead|
-|---|Wojtek Grochola|---|
+|wojgrochola|Wojtek Grochola|front/back end|
 |---|Damian Janas|---|
 |---|Piotr Leńczyk|---|
 |---|Bartek Kahl|---|
