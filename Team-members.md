@@ -4,7 +4,7 @@
 |---|Katarzyna Baran|Team Lead|
 |marcin2x|Marcin Jezierski|Tech Lead|
 |wojgrochola|Wojtek Grochola|---|
-|---|Damian Janas|---|
+|damian131|Damian Janas|---|
 |totodot|Piotr Leńczyk|---|
 |---|Bartek Kahl|---|
 |---|Justyna Michalik|---|
