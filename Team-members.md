@@ -9,6 +9,6 @@
 |---|Bartek Kahl|---|
 |---|Justyna Michalik|---|
 |---|Kamil Paradowski|---|
-|---|Arek Kozłowski|---|
+|ArkadiuszKozlowski|Arkadiusz Kozłowski|---|
 |---|Paweł Noga|---|
 |---|Grzegorz Gołaszewski|---|
