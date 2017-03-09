@@ -1,5 +1,9 @@
 # Assignments
 
+## Coordination
+* Katarzyna Baran
+* Marcin Jezierski
+
 ## WebApp
 * Piotr Leńczyk
 * Wojciech Grochola
@@ -14,15 +18,15 @@
 * Kamil Paradowski
 * Arkadiusz Kozłowski
 
-## Klient automatyczny
+## Automatic client
 * Bartek Kahl
 
-## Projekt REST API
+## REST API Project
 * Paweł Noga
 
-## Testy i dokumentacja
+## Documentation and tests
 * Justyna Michalik
 * Katarzyna Baran
 
-## Koordynacja i gaszenie pożarów
+## Ad-hoc tasks
 * Marcin Jezierski
