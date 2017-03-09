@@ -1,32 +1,32 @@
-# Assignments
+## Assignments
 
-## Coordination
+### Coordination
 * Katarzyna Baran
 * Marcin Jezierski
 
-## WebApp
+### WebApp
 * Piotr Leńczyk
 * Wojciech Grochola
 
-## Authentication service
+### Authentication service
 * Damian Janas
 
-## Sensor
+### Sensor
 * Grzegorz Gołaszewski
 
-## Monitor
+### Monitor
 * Kamil Paradowski
 * Arkadiusz Kozłowski
 
-## Auto client
+### Auto client
 * Bartek Kahl
 
-## REST API Project
+### REST API Project
 * Paweł Noga
 
-## Documentation and tests
+### Documentation and tests
 * Justyna Michalik
 * Katarzyna Baran
 
-## Ad-hoc tasks
+### Ad-hoc tasks
 * Marcin Jezierski
