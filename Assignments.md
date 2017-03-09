@@ -18,7 +18,7 @@
 * Kamil Paradowski
 * Arkadiusz Kozłowski
 
-## Automatic client
+## Auto client
 * Bartek Kahl
 
 ## REST API Project
