@@ -1,6 +1,6 @@
 ## Team members
 |GitHub login|Name|Main role|
-|---|---|---|---|---|
+|---|---|---|
 |kassqaa|Katarzyna Baran|Team Lead|
 |marcin2x|Marcin Jezierski|Tech Lead|
 |wojgrochola|Wojtek Grochola|---|
