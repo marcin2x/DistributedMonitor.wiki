@@ -17,6 +17,7 @@
 ### Monitor
 * Kamil Paradowski
 * Arkadiusz Kozłowski
+* Arkadiusz Salawa
 
 ### Auto client
 * Bartek Kahl
