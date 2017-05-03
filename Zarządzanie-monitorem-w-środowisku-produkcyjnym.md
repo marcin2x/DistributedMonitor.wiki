@@ -2,7 +2,6 @@
 Dane do logowania
 * IP: 52.232.125.49
 * Użytkownik: distributed_user
-* Hasło: Distributed123
 
 
 # Startowanie monitora
