@@ -8,6 +8,10 @@
 
 ***
 # Serwis autentykacyjny
+
+Aby uruchomić serwis autentykacyjny, należy uruchomić skrypt `scripts/run_auth.sh`.
+
+W celu zatrzymania serwisu uruchamiamy skrypt `scripts/stop_auth.sh`.
 ***
 
 
@@ -80,10 +84,12 @@ Aby uruchomić monitor należy uruchomić skrypt `scripts/run_monitor.sh`.
 
 W pliku **tcp_server_config.json** podany jest host i port, pod którym uruchomiony jest monitor.
 
-
+W celu zatrzymania monitora uruchamiamy skrypt `scripts/stop_monitor.sh`.
 ***
 # Sensor
 
 Sensor uruchamiany jest skryptem `scripts/run_sensor.sh`.
 
 Aby ustawić adres i port monitora do którego sensor wysyła pomiary otwieramy plik **sensor_config.json**, gdzie jesteśmy w stanie modyfikować te wartości.
+
+W celu zatrzymania sensora uruchamiamy skrypt `scripts/stop_sensor.sh`.
