@@ -56,11 +56,30 @@ Możemy zarejestrować monitory pod wskazanym adresem oraz portem.
 
 Aby dostać się do konkretnego monitora i zobaczyć pomiary, używamy do tego celu przycisku **View Details**.
 
+Po wejściu w detale będziemy w stanie śledzić pomiary na wykresach dla wybranych sensorów. Wykres umożliwia wyświetlenie
+danych pochodzących z zasobów **CPU** oraz **RAM**, przesyłanych przez wybrany sensor. Dodatkowo możemy filtrować dane wyświetlane na wykresie po dacie. Domyślnie wykres odświeża się co 10 sekund. Możemy to zmienić w polu nad wykresem.
 
+Pod wykresem znajduje się lista ostatnich pomiarów, które zostały przesłane do monitora.
+Listę możemy filtrować wyszukując po nazwie hosta.
+
+Oprócz prostych pomiarów pochodzących z sensora, możemy dodawać własne złożone pomiary:
+- średnia ruchoma istniejącego pomiaru
+- minimum istniejącego pomiaru 
+- maximum istniejącego pomiaru
+
+Po zatrzymaniu odświeżania wykresu, możemy wyeksportować dane do pliku __.csv__
 
 ***
 # Monitor
+
+Aby uruchomić monitor należy uruchomić skrypt `scripts/run_monitor.sh`.
+
+W pliku **tcp_server_config.json** podany jest host i port, pod którym uruchomiony jest monitor.
+
+
 ***
-
-
 # Sensor
+
+Sensor uruchamiany jest skryptem `scripts/run_sensor.sh`.
+
+Aby ustawić adres i port na którym uruchomiony jest monitor otwieramy plik **sensor_config.json**, gdzie jesteśmy w stanie modyfikować te wartości.
