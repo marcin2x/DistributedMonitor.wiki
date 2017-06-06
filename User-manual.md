@@ -35,15 +35,26 @@ Jest możliwość wyświetlenia pomiarów dla konkretnego monitora. Należy wybr
 
 Przed uruchomieniem aplikacji należy zainstalować wymagane pakiety przez uruchomienie: `npm install`
 
-Po zainstalowaniu pakietów możemy zbudować projekt i uruchomić go w przeglądarce przez polecenie: `npm run postinstall`
+Po zainstalowaniu pakietów możemy zbudować projekt przez polecenie: `npm run postinstall`
 
-Należy odpalić `npm run server` aby uruchomić serwer proxy'ujący do api. 
+Należy odpalić `npm run server` aby uruchomić serwer proxy'ujący do api oraz aplikację na porcie **8080**. 
 
 W celu uruchomienia api lokalnie, możemy do tego użyć polecenia: `npm run localapi`
 
 ### Wejście na aplikację webową
 
+Po uruchomieniu api oraz aplikacji, możemy uruchomić ją w przeglądarce na bieżącej maszynie pod portem 8080.
 
+Zostaniemy przekierowani na stronę logowania. Aby uzyskać dostęp należy przejść proces rejestracji. 
+Przechodzimy do podstrony `/register` klikając przycisk **Sign up** pod formularzem logowania.
+Po podaniu danych i zatwierdzeniu rejestracji wracamy do ekranu logowania i logujemy się do aplikacji.
+
+Na ekranie dashboard'u zostanie pokazana lista dodanych przez użytkownika monitorów. 
+Możemy zarejestrować monitory pod wskazanym adresem oraz portem.
+
+[[images/dashboard.png]]
+
+Aby dostać się do konkretnego monitora i zobaczyć pomiary, używamy do tego celu przycisku **View Details**.
 
 
 
