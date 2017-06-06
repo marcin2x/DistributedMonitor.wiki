@@ -59,6 +59,8 @@ Aby dostać się do konkretnego monitora i zobaczyć pomiary, używamy do tego c
 Po wejściu w detale będziemy w stanie śledzić pomiary na wykresach dla wybranych sensorów. Wykres umożliwia wyświetlenie
 danych pochodzących z zasobów **CPU** oraz **RAM**, przesyłanych przez wybrany sensor. Dodatkowo możemy filtrować dane wyświetlane na wykresie po dacie. Domyślnie wykres odświeża się co 10 sekund. Możemy to zmienić w polu nad wykresem.
 
+[[images/webapp_chart.png]]
+
 Pod wykresem znajduje się lista ostatnich pomiarów, które zostały przesłane do monitora.
 Listę możemy filtrować wyszukując po nazwie hosta.
 
@@ -66,6 +68,8 @@ Oprócz prostych pomiarów pochodzących z sensora, możemy dodawać własne zł
 - średnia ruchoma istniejącego pomiaru
 - minimum istniejącego pomiaru 
 - maximum istniejącego pomiaru
+
+[[images/complex.png]]
 
 Po zatrzymaniu odświeżania wykresu, możemy wyeksportować dane do pliku __.csv__
 
@@ -82,4 +86,4 @@ W pliku **tcp_server_config.json** podany jest host i port, pod którym uruchomi
 
 Sensor uruchamiany jest skryptem `scripts/run_sensor.sh`.
 
-Aby ustawić adres i port na którym uruchomiony jest monitor otwieramy plik **sensor_config.json**, gdzie jesteśmy w stanie modyfikować te wartości.
+Aby ustawić adres i port monitora do którego sensor wysyła pomiary otwieramy plik **sensor_config.json**, gdzie jesteśmy w stanie modyfikować te wartości.
