@@ -31,6 +31,20 @@ Jest możliwość wyświetlenia pomiarów dla konkretnego monitora. Należy wybr
 
 # Klient webowy
 
+### Uruchomienie aplikacji webowej
+
+Przed uruchomieniem aplikacji należy zainstalować wymagane pakiety przez uruchomienie: `npm install`
+
+Po zainstalowaniu pakietów możemy zbudować projekt i uruchomić go w przeglądarce przez polecenie: `npm run postinstall`
+
+Należy odpalić `npm run server` aby uruchomić serwer proxy'ujący do api. 
+
+W celu uruchomienia api lokalnie, możemy do tego użyć polecenia: `npm run localapi`
+
+### Wejście na aplikację webową
+
+
+
 
 
 ***
