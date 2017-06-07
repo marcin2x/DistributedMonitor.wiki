@@ -27,7 +27,7 @@ Po uruchomieniu widzimy okno logowania. Jako użytkownika wpisujemy zarejestrowa
 
 Gdy użytkownik zaloguje się, przeniesie nas to do listy monitorów z podaną nazwą, adresem oraz portem.
 
-[[images/auto_client.png]]
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/auto_client.png]]
 
 Jest możliwość wyświetlenia pomiarów dla konkretnego monitora. Należy wybrać dany monitor, by dostać się do pomiarów.
 
@@ -56,14 +56,14 @@ Po podaniu danych i zatwierdzeniu rejestracji wracamy do ekranu logowania i logu
 Na ekranie dashboard'u zostanie pokazana lista dodanych przez użytkownika monitorów. 
 Możemy zarejestrować monitory pod wskazanym adresem oraz portem.
 
-[[images/dashboard.png]]
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/dashboard.PNG]]
 
 Aby dostać się do konkretnego monitora i zobaczyć pomiary, używamy do tego celu przycisku **View Details**.
 
 Po wejściu w detale będziemy w stanie śledzić pomiary na wykresach dla wybranych sensorów. Wykres umożliwia wyświetlenie
 danych pochodzących z zasobów **CPU** oraz **RAM**, przesyłanych przez wybrany sensor. Dodatkowo możemy filtrować dane wyświetlane na wykresie po dacie. Domyślnie wykres odświeża się co 10 sekund. Możemy to zmienić w polu nad wykresem.
 
-[[images/webapp_chart.png]]
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/webapp_chart.PNG]]
 
 Pod wykresem znajduje się lista ostatnich pomiarów, które zostały przesłane do monitora.
 Listę możemy filtrować wyszukując po nazwie hosta.
@@ -73,7 +73,7 @@ Oprócz prostych pomiarów pochodzących z sensora, możemy dodawać własne zł
 - minimum istniejącego pomiaru 
 - maximum istniejącego pomiaru
 
-[[images/complex.png]]
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/complex.PNG]]
 
 Po zatrzymaniu odświeżania wykresu, możemy wyeksportować dane do pliku __.csv__
 
