@@ -6,6 +6,9 @@
 * Python3.5 lub nowszy
 * pip
 
+## Autoclient
+* Java SDK 1.8
+
 # Instalacja pakietów
 W głównym folderze z modułem znajduje się plik requirements.txt, który zawiera wszystkie potrzebne pakiety do uruchomienia danego modułu. Aby je zainstalować należy wywołać:\
 `pip install -r requirements.txt`
