@@ -30,3 +30,6 @@ Wszystkie moduły są wstępnie skonfigurowane. W przypadku konieczności wprowa
 2. /src/sensor/sensor_config.json
 3. /scripts/stop_monitor.sh linia 2
 
+### Połączenie Autoclient <-> Serwer autoryzacyjny:
+1. /src/auto_client/desktop/src/main/resources/pl/client/config.properties
+
