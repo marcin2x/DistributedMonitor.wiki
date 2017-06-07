@@ -23,7 +23,7 @@ Uruchamiany jest on poprzez odpalenie pliku .jar:
 
 Po uruchomieniu widzimy okno logowania. Jako użytkownika wpisujemy zarejestrowanego maila, oraz hasło.
 
-[[images/desktop_login.png]]
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/desktop_login.png]]
 
 Gdy użytkownik zaloguje się, przeniesie nas to do listy monitorów z podaną nazwą, adresem oraz portem.
 
