@@ -31,6 +31,8 @@ Gdy użytkownik zaloguje się, przeniesie nas to do listy monitorów z podaną n
 
 Jest możliwość wyświetlenia pomiarów dla konkretnego monitora. Należy wybrać dany monitor, by dostać się do pomiarów.
 
+[[https://github.com/marcin2x/DistributedMonitor/blob/master/images/auto_client_measurements.png]]
+
 ***
 
 # Klient webowy
